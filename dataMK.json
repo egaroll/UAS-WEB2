@@ -1,0 +1,8 @@
+[
+    { "id": 1, "nama": "Algoritma & Struktur Data", "sks": 3, "nilaiAngka": 4.0, "nilaiHuruf": "A" },
+    { "id": 2, "nama": "Pemrograman Web 2", "sks": 3, "nilaiAngka": 3.7, "nilaiHuruf": "A-" },
+    { "id": 3, "nama": "Basis Data Lanjut", "sks": 3, "nilaiAngka": 3.3, "nilaiHuruf": "B+" },
+    { "id": 4, "nama": "Kecerdasan Buatan", "sks": 3, "nilaiAngka": 4.0, "nilaiHuruf": "A" },
+    { "id": 5, "nama": "Sistem Operasi", "sks": 3, "nilaiAngka": 3.7, "nilaiHuruf": "A-" }
+  ]
+  
